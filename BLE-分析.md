@@ -20,6 +20,7 @@ iorgane 智能水杯是通过 BLE 与手机通信。
 以下仅阐述 UUID 为 `0000fff0-0000-1000-8000-00805f9b34fb` 服务中的 Characteristic
 
 | UUID | 描述 |
+| --- | --- |
 | 0000fff4-0000-1000-8000-00805f9b34fb | NOTIFY, READ |
 | 0000fff5-0000-1000-8000-00805f9b34fb | WRITE |
 
