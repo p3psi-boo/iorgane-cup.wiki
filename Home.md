@@ -15,6 +15,7 @@ Ble 芯片：CC2540
     - 红：Data+
     - 绿：Data-
 - LCD
+  - 似乎为0.96寸
   - 24 Pin
 - 温度传感器 +　电容按键
   - 针脚定义（猜测）
@@ -31,7 +32,7 @@ Ble 芯片：CC2540
   - 有些 BLE 指令无法工作
 - [com.example.iorgane_3.0_3.apk](https://files.catbox.moe/2dpc79.apk)
   - MD5: e1d4f8ce4ebca4f4ad54f5f4f272dfd9
-  - 已混淆
+  - 大部分已混淆
   - 无法通过 ADB 启动 `ActSetting` Activity
 
 由于运营公司倒闭，APP 内无法注册，但是可使用 ADB 直接运行 `ActSetting` Activity（仅在 yjrcup.apk 成功），这样可以进行绑定水杯等操作。
