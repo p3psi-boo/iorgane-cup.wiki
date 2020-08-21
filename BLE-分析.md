@@ -83,3 +83,23 @@ public static void intToBytes(int n, byte[] array, int offset) {
 输入数据：`[83, -90]`
 - 杯子为空杯时，校准重力传感器
 
+## 对 `com.example.iorgane_3.0_3.apk` 分析
+
+关键文件在 `com.example.iorgane.service.BleService`
+
+### 主动同步水杯
+
+输入数据：`[83, 68]`
+
+### 应答水杯
+
+输入数据：`[83, 69]`
+
+### 取消饮水提醒
+
+输入数据：`[83, 66, 00, 00, 00, 00]`
+
+### 用户解绑（猜测，大概率不是）
+
+输入数据：`[83, 75] + username`
+- `username` 为字符串转换的字符数组，用户名 
